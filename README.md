@@ -52,6 +52,10 @@ Real old videos:  ```../datasets/real-old-videos```
   experiments/pretrained_models/MFDIN_old_2P.pth
   
   ```
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](./LICENSE) file for details.
 
 ## Citation
 
@@ -67,8 +71,3 @@ If you find MFDIN useful in your research, please consider cite:
   year={2022},
   publisher={IEEE}
 }
-
-## License
-
-This project is licensed under the MIT License.
-See the [LICENSE](./LICENSE) file for details.

@@ -57,6 +57,9 @@ Real old videos:  ```../datasets/real-old-videos```
 This project is licensed under the MIT License.
 See the [LICENSE](./LICENSE) file for details.
 
+For information about commercial use, citation, and voluntary sponsorship,
+please see the [Commercial Use Guidance](./Commercial%20Use%20Guidance.md).
+
 ## Citation
 
 If you find MFDIN useful in your research, please consider cite:

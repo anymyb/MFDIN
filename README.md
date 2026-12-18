@@ -67,3 +67,8 @@ If you find MFDIN useful in your research, please consider cite:
   year={2022},
   publisher={IEEE}
 }
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](./LICENSE) file for details.
